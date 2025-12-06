@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: resource-server
+
+  datasource:
+    username: postgres
+    password: qwer
+    url: jdbc:postgresql://localhost:5432/users_db
+    driver-class-name: org.postgresql.Driver
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9000
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+
+server:
+  port: 8080
